@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "旷野公开作品数据 · Wilderness public catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "snapshot_date",
+    "source",
+    "count",
+    "works"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "works": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "url",
+          "category",
+          "summary",
+          "author",
+          "wilderness_url",
+          "network",
+          "mobile",
+          "login",
+          "chineseSupport"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "category": {
+            "enum": [
+              "personal",
+              "blog",
+              "game",
+              "tool",
+              "interactive",
+              "knowledge"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author": {
+            "type": "string",
+            "minLength": 1
+          },
+          "wilderness_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "network": {
+            "enum": [
+              "direct",
+              "vpn",
+              "unknown"
+            ]
+          },
+          "mobile": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "login": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "chineseSupport": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
