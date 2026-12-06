@@ -2,7 +2,7 @@
 
 旷野官网已公开收录的独立网站目录。这份快照可供导航站、周刊、研究与独立项目引用，并保留每件作品的原站链接、作者公开署名和旷野作品页。
 
-**快照日期 2026-12-01，共 312 件作品，字段版本 1。**
+**快照日期 2026-12-06，共 311 件作品，字段版本 1。**
 
 - [JSON](wilderness.json) 带快照信息和 `works` 列表。
 - [CSV](wilderness.csv) 一件作品一行，UTF-8 编码。
@@ -31,7 +31,7 @@ Discovered via [Wilderness](https://www.wsite.club/)
 
 An export of the independent sites listed publicly on Wilderness. Directories, newsletters, researchers, and independent projects can use it with the original site URL, public creator credit, and Wilderness entry intact.
 
-**Snapshot 2026-12-01 · 312 works · Schema version 1.**
+**Snapshot 2026-12-06 · 311 works · Schema version 1.**
 
 - [JSON](wilderness.json) contains snapshot metadata and the `works` array.
 - [CSV](wilderness.csv) gives one work per row in UTF-8.
