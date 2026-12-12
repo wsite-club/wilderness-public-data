@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-06",
+  "snapshot_date": "2026-12-12",
   "source": "https://www.wsite.club/",
-  "count": 311,
+  "count": 310,
   "works": [
     {
       "id": "100-days",
@@ -2293,32 +2293,6 @@
       "chineseSupport": "yes"
     },
     {
-      "id": "dragonpit-v4",
-      "name": "龙坑斗技 · 联机",
-      "url": "https://lab.wsite.club/games/v4/",
-      "category": "game",
-      "summary": "龙坑飞刀的正式 V4，用键鼠玩经典对决、海克斯和团队战。",
-      "author": "好玩实验室",
-      "wilderness_url": "https://www.wsite.club/explore/works/dragonpit-v4/",
-      "network": "direct",
-      "mobile": "no",
-      "login": "no",
-      "chineseSupport": "yes"
-    },
-    {
-      "id": "dragonpit-v41",
-      "name": "龙坑斗技 · 触屏双摇杆 V4.1",
-      "url": "https://lab.wsite.club/games/v4.1/",
-      "category": "game",
-      "summary": "龙坑斗技的独立触屏测试版，横过手机就能用双摇杆走位和施法。",
-      "author": "好玩实验室",
-      "wilderness_url": "https://www.wsite.club/explore/works/dragonpit-v41/",
-      "network": "direct",
-      "mobile": "yes",
-      "login": "no",
-      "chineseSupport": "yes"
-    },
-    {
       "id": "driftwood-design-comparison",
       "name": "Driftwood 同题网页对照",
       "url": "https://www.asumacodes.xyz/arena/driftwood",
@@ -2930,13 +2904,13 @@
       "chineseSupport": "no"
     },
     {
-      "id": "mundo-cleaver-v1",
-      "name": "蒙多飞刀 · V1",
-      "url": "https://lab.wsite.club/games/v1/",
+      "id": "mundo-cleaver",
+      "name": "蒙多大菜刀",
+      "url": "https://www.bilibili.com/toy/mundo-cleaver/index.html",
       "category": "game",
-      "summary": "一人一把菜刀，用走位和预判打一场龙坑半场对决。",
+      "summary": "在三维场地里躲开飞刀，再猜对手下一步往哪走。",
       "author": "好玩实验室",
-      "wilderness_url": "https://www.wsite.club/explore/works/mundo-cleaver-v1/",
+      "wilderness_url": "https://www.wsite.club/explore/works/mundo-cleaver/",
       "network": "direct",
       "mobile": "yes",
       "login": "no",
@@ -3420,6 +3394,19 @@
       "wilderness_url": "https://www.wsite.club/explore/works/riemann-hands-on-course/",
       "network": "direct",
       "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
+      "id": "riftwatch",
+      "name": "异界远征",
+      "url": "https://www.bilibili.com/toy/yijie-180/index.html",
+      "category": "game",
+      "summary": "选一个职业，在一波波敌人之间选卡、换装备，把同一招打出不同效果。",
+      "author": "好玩实验室",
+      "wilderness_url": "https://www.wsite.club/explore/works/riftwatch/",
+      "network": "direct",
+      "mobile": "no",
       "login": "no",
       "chineseSupport": "yes"
     },
