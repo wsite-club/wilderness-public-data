@@ -2,7 +2,7 @@
   "schema_version": 1,
   "snapshot_date": "2026-12-17",
   "source": "https://www.wsite.club/",
-  "count": 330,
+  "count": 333,
   "works": [
     {
       "id": "100-days",
@@ -64,6 +64,19 @@
       "summary": "一本可以翻页、盖印章和贴贴纸的电子手帐。书、挂件和桌面都是可以转动查看的 3D 场景。",
       "author": "@Xian0063",
       "wilderness_url": "https://www.wsite.club/explore/works/animals-at-work-planner/",
+      "network": "direct",
+      "mobile": "unknown",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
+      "id": "ant-games",
+      "name": "蚂蚁游戏",
+      "url": "https://antgames.ai/zh/",
+      "category": "game",
+      "summary": "从造一座铁路桥，到拼一艘太空战舰。",
+      "author": "Ant Games",
+      "wilderness_url": "https://www.wsite.club/explore/works/ant-games/",
       "network": "direct",
       "mobile": "unknown",
       "login": "no",
@@ -3840,6 +3853,19 @@
       "chineseSupport": "yes"
     },
     {
+      "id": "sprinter",
+      "name": "Sprinter · 闪客时代的百米赛",
+      "url": "https://sprintergame.im/",
+      "category": "game",
+      "summary": "左右方向键各管一条腿，跑完一百米。",
+      "author": "GAMEDESIGN",
+      "wilderness_url": "https://www.wsite.club/explore/works/sprinter/",
+      "network": "direct",
+      "mobile": "no",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
       "id": "starfall-moba",
       "name": "星陨战纪 Starfall",
       "url": "https://sanwan.ai/games/xingyun-moba/",
@@ -4111,6 +4137,19 @@
       "mobile": "unknown",
       "login": "no",
       "chineseSupport": "no"
+    },
+    {
+      "id": "vivytv",
+      "name": "vivyTV",
+      "url": "https://vivyv.com/",
+      "category": "tool",
+      "summary": "按片名找动画，从简介直接翻到分集列表。",
+      "author": "vivyTV 站长",
+      "wilderness_url": "https://www.wsite.club/explore/works/vivytv/",
+      "network": "direct",
+      "mobile": "unknown",
+      "login": "unknown",
+      "chineseSupport": "yes"
     },
     {
       "id": "voidlight-depths",
