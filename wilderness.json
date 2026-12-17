@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-12",
+  "snapshot_date": "2026-12-17",
   "source": "https://www.wsite.club/",
-  "count": 310,
+  "count": 330,
   "works": [
     {
       "id": "100-days",
@@ -16,6 +16,32 @@
       "mobile": "unknown",
       "login": "no",
       "chineseSupport": "no"
+    },
+    {
+      "id": "43gg-boba-soda",
+      "name": "啵啵汽水厂",
+      "url": "https://jerryliu369.github.io/43gg/?app=boba-soda",
+      "category": "game",
+      "summary": "在步数用完以前，把同色小气泡串起来，完成这一杯的订单。",
+      "author": "JerryLiu369",
+      "wilderness_url": "https://www.wsite.club/explore/works/43gg-boba-soda/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
+      "id": "43gg-snow-rush",
+      "name": "飞跃雪线",
+      "url": "https://jerryliu369.github.io/43gg/?app=snow-rush",
+      "category": "game",
+      "summary": "用一根手指滑下雪坡，赶在红旗旁松手起跳。",
+      "author": "JerryLiu369",
+      "wilderness_url": "https://www.wsite.club/explore/works/43gg-snow-rush/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
     },
     {
       "id": "airlines-projects",
@@ -65,6 +91,19 @@
       "author": "Patrick Gillespie",
       "wilderness_url": "https://www.wsite.club/explore/works/ascii-art/",
       "network": "vpn",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
+      "id": "aurelia-isle-of-light",
+      "name": "Aurelia · 逐光岛",
+      "url": "https://ammosu.github.io/aurelia-isle-of-light/",
+      "category": "game",
+      "summary": "岛上有一座熄灭的灯塔，点亮它需要找回七片阳光。",
+      "author": "ammosu",
+      "wilderness_url": "https://www.wsite.club/explore/works/aurelia-isle-of-light/",
+      "network": "direct",
       "mobile": "yes",
       "login": "no",
       "chineseSupport": "no"
@@ -250,6 +289,19 @@
       "mobile": "unknown",
       "login": "no",
       "chineseSupport": "unknown"
+    },
+    {
+      "id": "chongqing-city-lab",
+      "name": "山城构造",
+      "url": "https://starrysea1412.github.io/chongqing-procedural-city-gpt-6.3-astra/",
+      "category": "interactive",
+      "summary": "拨动几项参数，看看一座山城怎样把轻轨送进楼里。",
+      "author": "StarrySea1412",
+      "wilderness_url": "https://www.wsite.club/explore/works/chongqing-city-lab/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
     },
     {
       "id": "chuanma",
@@ -2293,6 +2345,19 @@
       "chineseSupport": "yes"
     },
     {
+      "id": "dongpo-travelogue",
+      "name": "东坡行记",
+      "url": "https://huanghu.ink/",
+      "category": "knowledge",
+      "summary": "沿着一张地图，看看苏轼走过哪些地方，又在哪里成了苏东坡。",
+      "author": "Phodal",
+      "wilderness_url": "https://www.wsite.club/explore/works/dongpo-travelogue/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
       "id": "driftwood-design-comparison",
       "name": "Driftwood 同题网页对照",
       "url": "https://www.asumacodes.xyz/arena/driftwood",
@@ -2343,6 +2408,19 @@
       "mobile": "unknown",
       "login": "no",
       "chineseSupport": "no"
+    },
+    {
+      "id": "firework-sketchbook",
+      "name": "花火绘",
+      "url": "https://fire.bbshare.cc/",
+      "category": "interactive",
+      "summary": "画一笔，再把这条线放到湖面上空炸开。",
+      "author": "bbshare",
+      "wilderness_url": "https://www.wsite.club/explore/works/firework-sketchbook/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
     },
     {
       "id": "fluid",
@@ -2488,6 +2566,19 @@
       "chineseSupport": "no"
     },
     {
+      "id": "hk-metro-driver",
+      "name": "香港地铁驾驶模拟器",
+      "url": "https://www.bilibili.com/toy/hk-metro-driver/index.html",
+      "category": "game",
+      "summary": "从九龙湾开往牛头角，先把站台边的车门关好。",
+      "author": "梦想成为测评博主",
+      "wilderness_url": "https://www.wsite.club/explore/works/hk-metro-driver/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
       "id": "hx-6-hexapod",
       "name": "HX-6 六足机器人试验台",
       "url": "https://glittery-stardust-885b97.netlify.app/",
@@ -2523,6 +2614,19 @@
       "wilderness_url": "https://www.wsite.club/explore/works/icones/",
       "network": "direct",
       "mobile": "unknown",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
+      "id": "india-follow-the-sun",
+      "name": "跟着太阳去印度",
+      "url": "https://jaydev-27.github.io/india-follow-the-sun/",
+      "category": "interactive",
+      "summary": "在喀拉拉的水面轻点一下，让花纹从指尖漾开。",
+      "author": "Jatin",
+      "wilderness_url": "https://www.wsite.club/explore/works/india-follow-the-sun/",
+      "network": "direct",
+      "mobile": "yes",
       "login": "no",
       "chineseSupport": "no"
     },
@@ -2904,6 +3008,19 @@
       "chineseSupport": "no"
     },
     {
+      "id": "mothloom",
+      "name": "双生绣",
+      "url": "https://jerryliu369.github.io/43gg/?app=mothloom",
+      "category": "game",
+      "summary": "在一对蛾翼上落针，金线却跑到了另一边。",
+      "author": "JerryLiu369",
+      "wilderness_url": "https://www.wsite.club/explore/works/mothloom/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
       "id": "mundo-cleaver",
       "name": "蒙多大菜刀",
       "url": "https://www.bilibili.com/toy/mundo-cleaver/index.html",
@@ -3008,6 +3125,19 @@
       "chineseSupport": "no"
     },
     {
+      "id": "normal-service",
+      "name": "Normal Service · 一分钟的日常",
+      "url": "https://skibitsky.github.io/normal-service/",
+      "category": "game",
+      "summary": "面包店已经没有面粉，电台却要播出十二个人买面包的声音。",
+      "author": "Gleb · skibitsky",
+      "wilderness_url": "https://www.wsite.club/explore/works/normal-service/",
+      "network": "direct",
+      "mobile": "no",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
       "id": "null-apps",
       "name": "零集",
       "url": "https://apps.null2null.com/",
@@ -3071,6 +3201,19 @@
       "mobile": "unknown",
       "login": "no",
       "chineseSupport": "unknown"
+    },
+    {
+      "id": "one-frame-snow",
+      "name": "一瞬 · 雪原里的双反相机",
+      "url": "https://4m8q1aygnbc9c.doubao.link/app/app_17kws5cnmb5",
+      "category": "interactive",
+      "summary": "走进想象中的北海道，低下头看一眼双反相机的取景屏。",
+      "author": "Chen_E_",
+      "wilderness_url": "https://www.wsite.club/explore/works/one-frame-snow/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
     },
     {
       "id": "one-heartbeat",
@@ -3216,6 +3359,19 @@
       "chineseSupport": "no"
     },
     {
+      "id": "pelagia-moonveil",
+      "name": "Pelagia · 会发声的水母",
+      "url": "https://pelagia.caseyjhand.com/",
+      "category": "interactive",
+      "summary": "用手指引一只发光的水母游过深海，顺手弹一段旋律。",
+      "author": "cyanheads",
+      "wilderness_url": "https://www.wsite.club/explore/works/pelagia-moonveil/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
       "id": "phosphor-miner",
       "name": "深井矿工",
       "url": "https://www.bilibili.com/toy/PhosphorMiner/index.html",
@@ -3251,6 +3407,19 @@
       "wilderness_url": "https://www.wsite.club/explore/works/pocket-city/",
       "network": "direct",
       "mobile": "unknown",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
+      "id": "port-solana",
+      "name": "Port Solana · 公元一万年的海港",
+      "url": "https://rezait00.github.io/port-solana/",
+      "category": "game",
+      "summary": "走进公元一万年的海滨城市，沿着棕榈树和高架路去找海。",
+      "author": "RezAIT00",
+      "wilderness_url": "https://www.wsite.club/explore/works/port-solana/",
+      "network": "direct",
+      "mobile": "no",
       "login": "no",
       "chineseSupport": "no"
     },
@@ -3645,6 +3814,19 @@
       "chineseSupport": "unknown"
     },
     {
+      "id": "skyglide-olympus",
+      "name": "SkyGlide · 从奥林匹斯山起飞",
+      "url": "https://joji228.github.io/SkyGlide/",
+      "category": "game",
+      "summary": "站在山顶木栈道的尽头，助跑几步，飞进脚下的峡谷。",
+      "author": "Joji228",
+      "wilderness_url": "https://www.wsite.club/explore/works/skyglide-olympus/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
       "id": "soulteary-home",
       "name": "苏洋博客",
       "url": "https://soulteary.com/",
@@ -3680,6 +3862,19 @@
       "wilderness_url": "https://www.wsite.club/explore/works/starry-nightrider/",
       "network": "direct",
       "mobile": "unknown",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
+      "id": "starweaver-return",
+      "name": "归途的魔法师",
+      "url": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html",
+      "category": "game",
+      "summary": "去时画一条路，回程时，魔法就会沿着这条路倒着演奏。",
+      "author": "shioa2006-game",
+      "wilderness_url": "https://www.wsite.club/explore/works/starweaver-return/",
+      "network": "direct",
+      "mobile": "no",
       "login": "no",
       "chineseSupport": "no"
     },
@@ -3866,6 +4061,19 @@
       "chineseSupport": "no"
     },
     {
+      "id": "underwater-photo-studio",
+      "name": "海色写真馆",
+      "url": "https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html",
+      "category": "game",
+      "summary": "跟着潜水猫米洛钻进珊瑚丛，等小鱼自己游进镜头。",
+      "author": "shioa2006-game",
+      "wilderness_url": "https://www.wsite.club/explore/works/underwater-photo-studio/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "no"
+    },
+    {
       "id": "uno-com-escada",
       "name": "Uno com Escada 梯子车赛道",
       "url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
@@ -3931,6 +4139,45 @@
       "chineseSupport": "no"
     },
     {
+      "id": "windart-fold-type",
+      "name": "双面活字",
+      "url": "https://tingfeng347.github.io/windart/?demo=press",
+      "category": "tool",
+      "summary": "一张折起来的纸，从左边读是白昼，从右边读是夜色。",
+      "author": "tingfeng347",
+      "wilderness_url": "https://www.wsite.club/explore/works/windart-fold-type/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
+      "id": "windart-groove",
+      "name": "轨道唱机",
+      "url": "https://tingfeng347.github.io/windart/?demo=groove",
+      "category": "tool",
+      "summary": "把鼓点排在黑胶唱片的五条圆环上。",
+      "author": "tingfeng347",
+      "wilderness_url": "https://www.wsite.club/explore/works/windart-groove/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
+      "id": "windart-kiln",
+      "name": "一日陶坊",
+      "url": "https://tingfeng347.github.io/windart/?demo=kiln",
+      "category": "tool",
+      "summary": "拖一拖旋转中的陶坯，把一只圆瓶拉出肩、腰和细长的颈。",
+      "author": "tingfeng347",
+      "wilderness_url": "https://www.wsite.club/explore/works/windart-kiln/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
       "id": "windblown",
       "name": "Windblown｜从窗边走进另一幅画",
       "url": "https://windblown.vercel.app/",
@@ -3964,6 +4211,19 @@
       "summary": "让数据、代码和研究过程更容易被看见。",
       "author": "谢益辉",
       "wilderness_url": "https://www.wsite.club/explore/works/yihui-home/",
+      "network": "direct",
+      "mobile": "yes",
+      "login": "no",
+      "chineseSupport": "yes"
+    },
+    {
+      "id": "youyuan-lantern",
+      "name": "游园 · 姑苏夜游",
+      "url": "https://justaboringname.github.io/youyuan/",
+      "category": "interactive",
+      "summary": "手里提一盏灯，沿着回廊找园中的十四处景。",
+      "author": "Justaboringname",
+      "wilderness_url": "https://www.wsite.club/explore/works/youyuan-lantern/",
       "network": "direct",
       "mobile": "yes",
       "login": "no",

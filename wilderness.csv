@@ -1,9 +1,12 @@
 ﻿id,name,url,category,summary,author,wilderness_url,network,mobile,login,chineseSupport
 100-days,100 Days,https://100.antfu.me/,interactive,把“每天做一点”，积累成视觉实验。,Anthony Fu,https://www.wsite.club/explore/works/100-days/,vpn,unknown,no,no
+43gg-boba-soda,啵啵汽水厂,https://jerryliu369.github.io/43gg/?app=boba-soda,game,在步数用完以前，把同色小气泡串起来，完成这一杯的订单。,JerryLiu369,https://www.wsite.club/explore/works/43gg-boba-soda/,direct,yes,no,yes
+43gg-snow-rush,飞跃雪线,https://jerryliu369.github.io/43gg/?app=snow-rush,game,用一根手指滑下雪坡，赶在红旗旁松手起跳。,JerryLiu369,https://www.wsite.club/explore/works/43gg-snow-rush/,direct,yes,no,yes
 airlines-projects,航司企划 · Airlines Projects,https://www.bilibili.com/toy/Airlines-Projects/index.html,game,从起名、画涂装、选基地开始办一家小航空公司。开局只经营几条航线，也得在机队和现金流之间做选择。,抄入成,https://www.wsite.club/explore/works/airlines-projects/,direct,unknown,no,yes
 animals-at-work-planner,动物也上班的电子手帐本,https://xianxie6.github.io/animals-planner-2027/,tool,一本可以翻页、盖印章和贴贴纸的电子手帐。书、挂件和桌面都是可以转动查看的 3D 场景。,@Xian0063,https://www.wsite.club/explore/works/animals-at-work-planner/,direct,unknown,no,yes
 antfu-home,Anthony Fu 的个人站,https://antfu.me/,personal,开源、文章，还有一些不设目的的实验。,Anthony Fu,https://www.wsite.club/explore/works/antfu-home/,vpn,yes,no,yes
 ascii-art,Text to ASCII Art,https://patorjk.com/software/taag/,tool,让普通文字，变成字符构成的画。,Patrick Gillespie,https://www.wsite.club/explore/works/ascii-art/,vpn,yes,no,no
+aurelia-isle-of-light,Aurelia · 逐光岛,https://ammosu.github.io/aurelia-isle-of-light/,game,岛上有一座熄灭的灯塔，点亮它需要找回七片阳光。,ammosu,https://www.wsite.club/explore/works/aurelia-isle-of-light/,direct,yes,no,no
 best-seat-in-the-house,Best Seat in the House 选座模拟,https://sael.net/seat-arena,interactive,一场虚构演出里的选座实验。可以从全场平面图定位座位，再转到该座位，看看离舞台多远、视线会不会偏。,@RyanSael,https://www.wsite.club/explore/works/best-seat-in-the-house/,direct,unknown,no,no
 bff-card-duel,大肥鱼的鱼缸 · 卡片对战,https://bigfatfish.cc/duel.html,game,在五轮虚构题目里调配模型卡和有限的筹码，决定这一局是加码还是换题。,@dafeifish,https://www.wsite.club/explore/works/bff-card-duel/,direct,unknown,no,yes
 big-fat-fish-tank,大肥鱼的鱼缸,https://bigfatfish.cc/,interactive,一个虚构 AI 角色的个人空间。今天在做什么、旧日记、角色设定与小游戏，都能从这个插画鱼缸里逛到。,@dafeifish,https://www.wsite.club/explore/works/big-fat-fish-tank/,direct,unknown,no,yes
@@ -18,6 +21,7 @@ chairmageddon,Chairmageddon 椅子镇,https://fowllabs.com/fable-5-2/chairmagedd
 chalk-cage,画地为牢,https://www.bilibili.com/toy/chalkcage/index.html,game,用几条直线把一块地板越切越小。小豆一直滚来滚去，你得看准它的位置，才知道哪一刀下得稳。,浩科工具站,https://www.wsite.club/explore/works/chalk-cage/,direct,yes,no,yes
 changhai-home,卢昌海的个人主页,https://www.changhai.org/,knowledge,沿着物理与科学，读懂一些更大的问题。,卢昌海,https://www.wsite.club/explore/works/changhai-home/,direct,no,no,yes
 chimera-vocal-synth,CHIMERA,https://www.chimera.audio/,tool,拖动舌头和嘴唇改变元音，也能让这个虚拟声道念词、唱歌或打节拍。,Jameson Hodge,https://www.wsite.club/explore/works/chimera-vocal-synth/,direct,unknown,no,unknown
+chongqing-city-lab,山城构造,https://starrysea1412.github.io/chongqing-procedural-city-gpt-6.3-astra/,interactive,拨动几项参数，看看一座山城怎样把轻轨送进楼里。,StarrySea1412,https://www.wsite.club/explore/works/chongqing-city-lab/,direct,yes,no,yes
 chuanma,川麻清账,https://www.wsite.club/tools/chuanma/,tool,牌桌上的热闹，不该被算账打断。,好玩实验室,https://www.wsite.club/explore/works/chuanma/,direct,yes,no,yes
 ciechanowski,Bartosz 的互动图解,https://ciechanow.ski/,knowledge,一篇文章，也可以是一间实验室。,Bartosz Ciechanowski,https://www.wsite.club/explore/works/ciechanowski/,vpn,yes,no,no
 ciechanowski-gps,GPS：从卫星信号算出位置,https://ciechanow.ski/gps/,knowledge,转一圈地球看卫星群，再用一步步可拖动的图解理解定位为什么依赖时间。,Bartosz Ciechanowski,https://www.wsite.club/explore/works/ciechanowski-gps/,direct,yes,no,no
@@ -175,10 +179,12 @@ discover-videocreate-74,VideoCreate,https://videocreate.org/,tool,视频反推�
 discover-withoutad-60,WithoutAD,https://withoutad.com/?locale=zh-CN,knowledge,面向孩子的学习与益智游戏平台，通过游戏化方式帮助孩子掌握知识，涵盖背单词、成语接龙、口算练习、函数曲线、凑24等学习工具，以及数独、推箱子、俄罗斯方块等经典益智游戏，全站无广告、无付费门槛,dexterdeng,https://www.wsite.club/explore/works/discover-withoutad-60/,direct,yes,no,yes
 discover-wxhub-19,万象中枢 WXHub,https://whatsyour.fun/,game,《王者荣耀》王者万象棋一体化工具站，查卡、抄阵容、摆站位一个站搞定：85 英雄/78 装备/254 天赋/99 效果牌图鉴、64 套阵容一图流、拖拽站位编辑器（可导出 PNG）、禁阵营应对推演、Buff 词典与快速认卡，拼音首字母搜索，无需注册，数据来自官方卡牌库,the,https://www.wsite.club/explore/works/discover-wxhub-19/,direct,yes,no,yes
 discover-yes-or-no-wheel-17,Yes or No Wheel,https://yesornot.net/,game,Spin the Yes or No Wheel - Get Your Free & Instant Decision - Struggling with a decision,Light,https://www.wsite.club/explore/works/discover-yes-or-no-wheel-17/,direct,yes,no,yes
+dongpo-travelogue,东坡行记,https://huanghu.ink/,knowledge,沿着一张地图，看看苏轼走过哪些地方，又在哪里成了苏东坡。,Phodal,https://www.wsite.club/explore/works/dongpo-travelogue/,direct,yes,no,yes
 driftwood-design-comparison,Driftwood 同题网页对照,https://www.asumacodes.xyz/arena/driftwood,interactive,同一份虚构语音日记应用的需求，两套可以操作的落地页。两边各有标题、演示和价格区，适合并排看版式差异。,@AsumaCodes,https://www.wsite.club/explore/works/driftwood-design-comparison/,direct,unknown,no,no
 er6-terrain-explorer,ER-6 Terrain Explorer｜火星地形实验,https://fable-rover.vercel.app/,interactive,像翻一张会动的工程图一样拆看六轮车，再切到沙丘或碎石地看看悬挂怎样变化。,Dilum Sanjaya,https://www.wsite.club/explore/works/er6-terrain-explorer/,unknown,unknown,no,no
 excalidraw,Excalidraw,https://excalidraw.com/,tool,让想法先以草图的样子出现。,Excalidraw 团队,https://www.wsite.club/explore/works/excalidraw/,vpn,yes,no,yes
 fable-visual-study-gallery,76 个单文件网页实验,https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/,interactive,76 个可单独打开的视觉实验，从流体、纸上墨纹到字体和机械场景。目录让你直接挑作品，卡片里还有对应的创作提示。,@MiaAI_lab,https://www.wsite.club/explore/works/fable-visual-study-gallery/,direct,unknown,no,no
+firework-sketchbook,花火绘,https://fire.bbshare.cc/,interactive,画一笔，再把这条线放到湖面上空炸开。,bbshare,https://www.wsite.club/explore/works/firework-sketchbook/,direct,yes,no,yes
 fluid,WebGL Fluid Simulation,https://paveldogreat.github.io/WebGL-Fluid-Simulation/,interactive,随手一划，颜色就有了生命。,Pavel Dobryakov,https://www.wsite.club/explore/works/fluid/,vpn,yes,no,no
 francis-turbine-explorer,Francis Turbine Explorer 水轮机剖解,https://cyrilremacle-byte.github.io/francis-turbine-explorer/,knowledge,用可以旋转的剖面和流动粒子讲水轮机怎样发电。从压力管开始，跟着水经过叶轮、发电机和出口。,@cyril_remacle,https://www.wsite.club/explore/works/francis-turbine-explorer/,direct,unknown,no,unknown
 galaxy-dive,Galaxy Dive 银河下潜,https://galaxy-dive.vercel.app/,interactive,一个能从深空缩进螺旋星系的浏览器实验。拖动可转视角，也能双击空间里的一点，让镜头飞过去。,@handsher_NGU,https://www.wsite.club/explore/works/galaxy-dive/,unknown,unknown,no,no
@@ -190,9 +196,11 @@ hands-robot-hand,Hands 机器人手图解,https://stormy.ai/hands,knowledge,从�
 haowan-lab,好玩实验室,https://lab.wsite.club/,personal,把“有个想法”，变成真正能打开的网站。,好玩实验室,https://www.wsite.club/explore/works/haowan-lab/,direct,yes,no,yes
 hexagonal-earth,Hexagonal Earth 六角地球,https://hexagonal.earth/,interactive,把地图分成一块块六边形。可以缩放去找地点，也能在白天、日落和夜晚之间切换，看同一块地形如何变化。,@avsa,https://www.wsite.club/explore/works/hexagonal-earth/,direct,unknown,no,no
 hitofude,HITOFUDE 一筆,https://shubhu121.github.io/hitdude/play/,game,一场仿佛画在纸上的横向剑斗。移动、挥刀和蓄力用的是少数几个按键，墨痕会在挥出去时变成画面的一部分。,@positronx_,https://www.wsite.club/explore/works/hitofude/,direct,unknown,no,no
+hk-metro-driver,香港地铁驾驶模拟器,https://www.bilibili.com/toy/hk-metro-driver/index.html,game,从九龙湾开往牛头角，先把站台边的车门关好。,梦想成为测评博主,https://www.wsite.club/explore/works/hk-metro-driver/,direct,yes,no,yes
 hx-6-hexapod,HX-6 六足机器人试验台,https://glittery-stardust-885b97.netlify.app/,interactive,一台会换步态的六足机器人。它在火星、月球和欧罗巴的场景里走动，速度、高度和足迹都能一起看。,Dilum Sanjaya,https://www.wsite.club/explore/works/hx-6-hexapod/,direct,unknown,no,no
 ichimai-one-page,一枚 Ichimai 单页互动展,https://ai.itokoba.com/ichimai/,interactive,在一张网页里做出流体、字形、布、声音和其他可动实验。往下每一段都有可以直接碰触的对象。,@hideki_climax,https://www.wsite.club/explore/works/ichimai-one-page/,direct,unknown,no,no
 icones,Icônes：图标的浏览与取用,https://icones.js.org/,tool,按图标库找一套风格一致的图标，进图库看同一套线宽和轮廓怎样画。,Anthony Fu,https://www.wsite.club/explore/works/icones/,direct,unknown,no,no
+india-follow-the-sun,跟着太阳去印度,https://jaydev-27.github.io/india-follow-the-sun/,interactive,在喀拉拉的水面轻点一下，让花纹从指尖漾开。,Jatin,https://www.wsite.club/explore/works/india-follow-the-sun/,direct,yes,no,no
 indiranagar-live,"Indiranagar, Live 班加罗尔 1 平方公里",https://indiranagar-live.vercel.app/,interactive,把班加罗尔 Indiranagar 一平方公里的街区做成可俯瞰和环绕的微缩景观。路名、车流和几个常走的地标都在界面里。,@anshu4321,https://www.wsite.club/explore/works/indiranagar-live/,unknown,unknown,no,no
 infall-black-hole,INFALL 你是一颗黑洞,https://infall-game.vercel.app/,game,操控一颗从很小尺度开始长大的黑洞。吃进身边的东西，画面会不断把镜头拉向新的尺度。,@AugustCastilIo,https://www.wsite.club/explore/works/infall-black-hole/,unknown,unknown,no,no
 intel-4004-lesion-map,4004 芯片故障图,https://rain-1.github.io/intel4004/web/4004-lesion.html,knowledge,一张可以逐个查看晶体管的 Intel 4004 图。模拟把某个晶体管变成常开或常闭，再显示哪些指令因此失效。,@slimer48484,https://www.wsite.club/explore/works/intel-4004-lesion-map/,direct,yes,no,no
@@ -222,6 +230,7 @@ mia-suminagashi,Suminagashi｜在水上画一幅浮墨,https://miaai-lab.github.
 ming-voyage,大明航海模拟器,https://www.bilibili.com/toy/zhenghe/index.html,game,从刘家港开出一支宝船船队。拖动海图看港口和季风，用舵调整方向，留意粮食和船员状态。,胖胖地球君,https://www.wsite.club/explore/works/ming-voyage/,direct,unknown,no,yes
 mist-locked-gate,雾锁山门,https://op7418.github.io/guizang-game-skill/,game,在雪雾山道上挥剑、格挡、闪避，寻找焚香的存档点。,歸藏,https://www.wsite.club/explore/works/mist-locked-gate/,direct,unknown,no,yes
 monster-math,Monster Math 算术小怪兽,https://monstermath.ai-created.com/,game,选一只怪兽作伙伴，在浏览器里的小冒险中用算术闯关。起步画面就能看见三种小伙伴不同的造型。,@AIandDesign,https://www.wsite.club/explore/works/monster-math/,direct,unknown,no,no
+mothloom,双生绣,https://jerryliu369.github.io/43gg/?app=mothloom,game,在一对蛾翼上落针，金线却跑到了另一边。,JerryLiu369,https://www.wsite.club/explore/works/mothloom/,direct,yes,no,yes
 mundo-cleaver,蒙多大菜刀,https://www.bilibili.com/toy/mundo-cleaver/index.html,game,在三维场地里躲开飞刀，再猜对手下一步往哪走。,好玩实验室,https://www.wsite.club/explore/works/mundo-cleaver/,direct,yes,no,yes
 musical-spirograph,Musical Spirograph：会发声的万花尺,https://musical.toys/toys/spirograph/,interactive,用一支绕圈运动的笔画出花瓣图案，听不同的轨道组合敲出节奏。,Tim Holman,https://www.wsite.club/explore/works/musical-spirograph/,direct,unknown,no,no
 mymingshu-fortune,個人運書（MyMingshu）,https://mymingshu.com/fortune,interactive,把八字与紫微斗数排成一本七章电子书。可以先翻样书，定制自己的运书需要付费。,小赫,https://www.wsite.club/explore/works/mymingshu-fortune/,direct,yes,yes,yes
@@ -230,11 +239,13 @@ neal-fun,Neal.fun,https://neal.fun/,personal,一个人的网页游乐场。,Neal
 nicky-emoji-simulator,Emoji Simulator：画一片会着火的森林,https://ncase.me/sim/,interactive,给树、火与空地写几条规则，用表情符号看一片森林怎样长起来又被火吞掉。,Nicky Case,https://www.wsite.club/explore/works/nicky-emoji-simulator/,direct,unknown,no,no
 nicky-nutshell,Nutshell：把注释藏在正文里,https://ncase.me/nutshell/,interactive,点一下带冒号的词，把补充解释原地展开，里面的词还能接着点。,Nicky Case,https://www.wsite.club/explore/works/nicky-nutshell/,direct,unknown,no,no
 nicky-projects,Nicky Case 的作品集,https://ncase.me/,personal,留一点好奇心，给复杂的世界。,Nicky Case,https://www.wsite.club/explore/works/nicky-projects/,vpn,no,no,no
+normal-service,Normal Service · 一分钟的日常,https://skibitsky.github.io/normal-service/,game,面包店已经没有面粉，电台却要播出十二个人买面包的声音。,Gleb · skibitsky,https://www.wsite.club/explore/works/normal-service/,direct,no,no,no
 null-apps,零集,https://apps.null2null.com/,tool,把四款 Android 应用的截图、系统要求和版本放在一个目录里。,零集,https://www.wsite.club/explore/works/null-apps/,direct,yes,no,yes
 ode-to-yosemite,Ode to Yosemite,https://ode-to-yosemite.vercel.app/,interactive,在约塞米蒂峡谷里走路或飞行，从岩壁旁看瀑布，再切换天气和时间。,Shlok Khemani,https://www.wsite.club/explore/works/ode-to-yosemite/,unknown,unknown,no,no
 oil-paint-walk,Oil Paint 油画里的散步,https://patch.gg/blendi/oil-paint,interactive,一段由立体油画笔触组成的漫步。可去极光下的雪坡，也能换成秋林，边走边看树叶、衣服和云里的笔触跟着场景移动。,@BlendiByl,https://www.wsite.club/explore/works/oil-paint-walk/,direct,unknown,no,no
 omage-1,omage-1 浏览器合成器,https://omage1.xyz/,tool,把一台硬件合成器的旋钮、琴键、鼓机与磁带轨道做成可操作的浏览器乐器。键盘或屏幕上的琴键都能用来听变化。,James Bickerton,https://www.wsite.club/explore/works/omage-1/,direct,unknown,no,no
 omw-castle-valley,omw 油画城堡山谷,https://omw-game.kimaki.dev/,game,把一张山谷像素画变成能走进去的油画场景。山谷、火把和城堡都由立体笔触构成，近看和远看会有不同细节。,@__morse,https://www.wsite.club/explore/works/omw-castle-valley/,direct,unknown,no,unknown
+one-frame-snow,一瞬 · 雪原里的双反相机,https://4m8q1aygnbc9c.doubao.link/app/app_17kws5cnmb5,interactive,走进想象中的北海道，低下头看一眼双反相机的取景屏。,Chen_E_,https://www.wsite.club/explore/works/one-frame-snow/,direct,yes,no,yes
 one-heartbeat,One Heartbeat 一次心跳,https://clockendbader.github.io/fable-builds/heartbeat/,knowledge,把一次心跳拆成可观察的阶段。左边的立体模型可以旋转或剖开，右边的说明和曲线跟着心跳进度前后变化。,@clockendbader,https://www.wsite.club/explore/works/one-heartbeat/,direct,unknown,no,unknown
 orb-farm,Orb.Farm,https://orb.farm/,game,在一只玻璃球里，放进一个小生态。,Max Bittker,https://www.wsite.club/explore/works/orb-farm/,vpn,unknown,no,no
 origami-helper,Origami Helper 3D 折纸助手,https://origamihelper.com/app/?lang=zh-Hans,tool,从纸杯、企鹅到方纸盒，选一张折纸就能逐步看它在屏幕里翻折。每一步还可以把视角转到纸的另一边。,@ryoma_nakajima,https://www.wsite.club/explore/works/origami-helper/,direct,yes,no,yes
@@ -246,9 +257,11 @@ password-game,The Password Game,https://neal.fun/password-game/,game,设一个�
 patatap,Patatap,https://patatap.com/,interactive,敲下一个按键，形状和声音一起回应。,Jono Brandel & Lullatone,https://www.wsite.club/explore/works/patatap/,vpn,yes,no,no
 patorjk,patorjk.com,https://patorjk.com/,personal,工具、编程，还有一些随机的小作品。,Patrick Gillespie,https://www.wsite.club/explore/works/patorjk/,vpn,yes,no,no
 patrick-layout-analyzer,Keyboard Layout Analyzer,https://patorjk.com/keyboard-layout-analyzer/,tool,输入同一段文本，看 QWERTY、Dvorak、Colemak 会把按键和指尖移动分配给哪几个手指。,Patrick Gillespie,https://www.wsite.club/explore/works/patrick-layout-analyzer/,direct,unknown,no,no
+pelagia-moonveil,Pelagia · 会发声的水母,https://pelagia.caseyjhand.com/,interactive,用手指引一只发光的水母游过深海，顺手弹一段旋律。,cyanheads,https://www.wsite.club/explore/works/pelagia-moonveil/,direct,yes,no,no
 phosphor-miner,深井矿工,https://www.bilibili.com/toy/PhosphorMiner/index.html,game,顺着木轨钻进一口深井，在倒计时结束前用钩子捞矿。背包和载重有限，抓到东西以后还得决定要不要带走。,扎克鸡,https://www.wsite.club/explore/works/phosphor-miner/,direct,unknown,no,yes
 pixel-art-base,Pixel Art Base：把图片变成像素画,https://www.pixelartbase.com/,tool,把图片压成一格格颜色，在同一个画面里比较原图、尺寸和调色板。,Felicia,https://www.wsite.club/explore/works/pixel-art-base/,direct,unknown,no,no
 pocket-city,Pocket City 掌中城市,https://april-zhu.com/pocketcity,interactive,把真实街角放进一只可以转着看的小盒子。阿姆斯特丹、上海、京都等地的建筑和树木，会随季节与当地环境改变样子。,April Zhu,https://www.wsite.club/explore/works/pocket-city/,direct,unknown,no,no
+port-solana,Port Solana · 公元一万年的海港,https://rezait00.github.io/port-solana/,game,走进公元一万年的海滨城市，沿着棕榈树和高架路去找海。,RezAIT00,https://www.wsite.club/explore/works/port-solana/,direct,no,no,no
 portals-worlds,Portals,https://portals-endless-worlds.netlify.app/,interactive,跟着镜头穿过一扇扇门，遇见洞穴壁画、浮世绘和从书页立起来的世界。,Ethan Mollick,https://www.wsite.club/explore/works/portals-worlds/,direct,unknown,no,no
 procedural-arm-rig,Procedural Arm Rig 程序化手臂,https://procedural-arm-rig.vercel.app/,interactive,一只用程序做出来的手臂，伸手、捏取、抓握、放下都能现场切换。还可以盖掉皮肤，看骨骼和权重。,@apekshik,https://www.wsite.club/explore/works/procedural-arm-rig/,unknown,unknown,no,no
 promptronic-3000,Promptronic 3000 模块合成器,http://promptronic3000.com/,tool,一台浏览器里的模块合成器。步进音序、振荡器和滤波各占一张面板，线缆显示声音的来路和去向。,@fabianstelzer,https://www.wsite.club/explore/works/promptronic-3000/,direct,unknown,no,no
@@ -279,9 +292,11 @@ shlok-photos,Shlok Khemani 的摄影集,https://www.shloked.com/photos,interacti
 silicon-seduction,Silicon Seduction 科技展逃脱,https://silicon-seduction.vercel.app/,game,从一场怪诞的科技峰会走出去。你要在七个房间里取得道具、应付不断出现的诱惑，并找到回家的路。,@ZryMiller,https://www.wsite.club/explore/works/silicon-seduction/,unknown,unknown,no,unknown
 sivers,Derek Sivers,https://sive.rs/,blog,简单的网页，也装得下复杂的思考。,Derek Sivers,https://www.wsite.club/explore/works/sivers/,vpn,yes,no,no
 sky-islands-flight,Sky Islands 浮空岛飞行,https://starknightt.github.io/sky-islands,interactive,在日落云海上飞行，绕过几座带瀑布和树的浮空岛。可以改变速度和高度，自己决定从哪一边靠近。,@prasenx,https://www.wsite.club/explore/works/sky-islands-flight/,direct,unknown,no,unknown
+skyglide-olympus,SkyGlide · 从奥林匹斯山起飞,https://joji228.github.io/SkyGlide/,game,站在山顶木栈道的尽头，助跑几步，飞进脚下的峡谷。,Joji228,https://www.wsite.club/explore/works/skyglide-olympus/,direct,yes,no,no
 soulteary-home,苏洋博客,https://soulteary.com/,blog,把工程实践，写成可以带走的经验。,苏洋,https://www.wsite.club/explore/works/soulteary-home/,direct,yes,no,yes
 starfall-moba,星陨战纪 Starfall,https://sanwan.ai/games/xingyun-moba/,game,一款在浏览器和电脑队友、对手打 5 对 5 的游戏。角色用历代人物来区分位置，开局前就能看技能、难度和推荐路线。,@FuSheng_0306,https://www.wsite.club/explore/works/starfall-moba/,direct,unknown,no,yes
 starry-nightrider,Starry Nightrider 星夜骑行,https://starrynightrider.com/,game,骑着自行车进到梵高《星夜》里的小镇。可以沿石路捡发光的球，送进尖塔，也可以顺路去看夜咖啡馆。,@ebbyamir,https://www.wsite.club/explore/works/starry-nightrider/,direct,unknown,no,no
+starweaver-return,归途的魔法师,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html,game,去时画一条路，回程时，魔法就会沿着这条路倒着演奏。,shioa2006-game,https://www.wsite.club/explore/works/starweaver-return/,direct,no,no,no
 stick-figure-run,火柴人向前冲·趣味物理模拟游戏,https://www.bilibili.com/toy/jEAjzbsdO0QaRr4d/index.html,game,给火柴人捏一套走路姿势，再看它能不能在方格纸跑道上前进。髋、膝、踝、肩和肘都能分别调整。,分形噪波,https://www.wsite.club/explore/works/stick-figure-run/,direct,unknown,no,yes
 string-mirror,String Mirror 画一根会响的弦,https://hashem-al-ghaili.github.io/music-maker/,tool,在画布上画出弦，用鼠标拨动，再把它们和节拍放在一起。页面也有摄像头玩法，直接选鼠标就能进入。,@HashemGhaili,https://www.wsite.club/explore/works/string-mirror/,direct,unknown,no,no
 suminagashi,墨流し · Suminagashi,https://suminagashi-fjdbyyqi.manus.space/,interactive,用鼠标拨动水面，看墨色在纸面上散开、交叉，留下独一份的纹理。,ハヤシモン,https://www.wsite.club/explore/works/suminagashi/,direct,unknown,no,unknown
@@ -296,14 +311,19 @@ toy-photo-simulator,摄影模拟器,https://www.bilibili.com/toy/JaychiZ_PhotoSi
 toy-usb-insertion,USB 模拟器3D,https://www.bilibili.com/toy/usb/index.html,game,一只手拿着 USB 插头想插进电脑。点一下就能把接口翻个面，拖得越久，手上的动作越难猜。,希辰Sirius,https://www.wsite.club/explore/works/toy-usb-insertion/,direct,unknown,no,yes
 trust,The Evolution of Trust,https://ncase.me/trust/,interactive,信任不是讲出来的，是玩出来的。,Nicky Case,https://www.wsite.club/explore/works/trust/,vpn,no,no,yes
 twenty-design-directions,Twenty Directions 二十种落地页设计,https://jwt-designs-preview.noone-697.workers.dev/,interactive,让同一个 JWT 产品的内容走二十种视觉方向。从瑞士网格到机场航班牌，每张设计都能独立打开、滚动和操作。,@Tmeister,https://www.wsite.club/explore/works/twenty-design-directions/,unknown,unknown,no,no
+underwater-photo-studio,海色写真馆,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html,game,跟着潜水猫米洛钻进珊瑚丛，等小鱼自己游进镜头。,shioa2006-game,https://www.wsite.club/explore/works/underwater-photo-studio/,direct,yes,no,no
 uno-com-escada,Uno com Escada 梯子车赛道,https://viktorkav.com.br/apoio/uno-com-escada/fable/,game,开一辆车顶绑着梯子的菲亚特 Uno 跑赛道。低视角能看到车身晃动和路缘石，车辆、景物和引擎声都由程序生成。,Viktor Kav,https://www.wsite.club/explore/works/uno-com-escada/,direct,unknown,no,no
 v8-four-stroke,V8 Four-Stroke 四冲程发动机,https://andreysuperiorgit.github.io/v8/,knowledge,一台可以慢放、剖看和调节转速的 V8。缸内颜色、活塞运动和两侧的读数在同一屏联动。,@andreysuperior,https://www.wsite.club/explore/works/v8-four-stroke/,direct,yes,no,no
 vippi,VIPPI 雨夜港口守关,https://vippi.vercel.app/,game,在雨中的港口完成一轮轮守关。探照灯和集装箱让场地有清楚的明暗分区，开局可以选难度和灵敏度。,@Shrit1401,https://www.wsite.club/explore/works/vippi/,unknown,unknown,no,no
 voidlight-depths,Voidlight Depths 太空甲板探险,https://kevintngo.github.io/voidlight/,game,一座可以逐层探索的太空设施。通道和灯光都是现场绘制的，屏幕上还留了先看自动演示、再接手的入口。,Kevin Ngo,https://www.wsite.club/explore/works/voidlight-depths/,direct,unknown,no,no
 where-is-everybody,Where Is Everybody? 费米悖论假设实验,https://where-is-everybody-fermi.netlify.app/,knowledge,一篇把费米悖论写成可交互图表的文章。它给出多种解释，让你动手改变先验设定，看推断会往哪边移。,@emollick,https://www.wsite.club/explore/works/where-is-everybody/,direct,yes,no,no
+windart-fold-type,双面活字,https://tingfeng347.github.io/windart/?demo=press,tool,一张折起来的纸，从左边读是白昼，从右边读是夜色。,tingfeng347,https://www.wsite.club/explore/works/windart-fold-type/,direct,yes,no,yes
+windart-groove,轨道唱机,https://tingfeng347.github.io/windart/?demo=groove,tool,把鼓点排在黑胶唱片的五条圆环上。,tingfeng347,https://www.wsite.club/explore/works/windart-groove/,direct,yes,no,yes
+windart-kiln,一日陶坊,https://tingfeng347.github.io/windart/?demo=kiln,tool,拖一拖旋转中的陶坯，把一只圆瓶拉出肩、腰和细长的颈。,tingfeng347,https://www.wsite.club/explore/works/windart-kiln/,direct,yes,no,yes
 windblown,Windblown｜从窗边走进另一幅画,https://windblown.vercel.app/,interactive,在被风吹动的房间里起步，自己走到画面深处，找到通向下一幕的入口。,@nan_in_space,https://www.wsite.club/explore/works/windblown/,unknown,unknown,no,no
 windows-xp-bilibili,Windows XP 网页怀旧桌面,https://www.bilibili.com/toy/WindowXP/index.html,interactive,打开一张能操作的怀旧电脑桌面。左下角的「开始」菜单能打开扫雷和画图，两个程序各有自己的窗口。,不爱唠嗑的芒果,https://www.wsite.club/explore/works/windows-xp-bilibili/,direct,unknown,no,yes
 yihui-home,谢益辉的个人网站,https://yihui.org/,knowledge,让数据、代码和研究过程更容易被看见。,谢益辉,https://www.wsite.club/explore/works/yihui-home/,direct,yes,no,yes
+youyuan-lantern,游园 · 姑苏夜游,https://justaboringname.github.io/youyuan/,interactive,手里提一盏灯，沿着回廊找园中的十四处景。,Justaboringname,https://www.wsite.club/explore/works/youyuan-lantern/,direct,yes,no,yes
 yuniwish,予你祝福 YuniWish,https://yuniwish.com/zh-cn/h5-cake-letter.html,interactive,转动 3D 蛋糕，吹灭蜡烛，再拆开一封生日信。,YuniWish,https://www.wsite.club/explore/works/yuniwish/,direct,yes,no,yes
 zen-zone,The Zen Zone,https://thezen.zone/,game,给无处安放的手指，一点简单的小事。,Tim Holman,https://www.wsite.club/explore/works/zen-zone/,vpn,unknown,no,no
 zenpen,ZenPen,https://zenpen.io/,tool,把界面拿走，把注意力还给文字。,Tim Holman,https://www.wsite.club/explore/works/zenpen/,vpn,no,no,no
